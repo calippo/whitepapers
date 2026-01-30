@@ -1,0 +1,610 @@
+/* ========================================
+   SaaS Melting Whitepaper — Buildo Style
+   ======================================== */
+
+:root {
+  /* Buildo Colors */
+  --midnight-100: #1a2228;
+  --midnight-80: #25313B;
+  --midnight-60: #4A5C77;
+  --midnight-40: #7A8FA6;
+  --midnight-20: #B8C4D1;
+  --midnight-10: #D9E1E8;
+  --midnight-5: #E9F3FC;
+  --white: #ffffff;
+
+  /* Accent */
+  --accent: #2563eb;
+  --accent-light: #3b82f6;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Layout */
+  --content-width: 720px;
+  --page-padding: 2rem;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--midnight-80);
+  background: var(--white);
+}
+
+/* ========================================
+   Whitepaper Layout
+   ======================================== */
+
+.whitepaper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.whitepaper-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-lg) var(--page-padding);
+  background: var(--white);
+  border-bottom: 1px solid var(--midnight-10);
+}
+
+.logo {
+  color: var(--midnight-80);
+}
+
+.logo svg {
+  height: 28px;
+  width: auto;
+}
+
+.header-meta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: 0.875rem;
+  color: var(--midnight-40);
+}
+
+.doc-type {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+/* Content */
+.whitepaper-content {
+  flex: 1;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--page-padding);
+  width: 100%;
+}
+
+/* Footer */
+.whitepaper-footer {
+  padding: var(--space-xl) var(--page-padding);
+  border-top: 1px solid var(--midnight-10);
+  background: var(--midnight-5);
+}
+
+.footer-content {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+  color: var(--midnight-40);
+}
+
+.separator {
+  color: var(--midnight-20);
+}
+
+/* ========================================
+   Typography
+   ======================================== */
+
+.title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--midnight-100);
+  margin-bottom: var(--space-md);
+  letter-spacing: -0.02em;
+}
+
+.title + p {
+  font-size: 1.25rem;
+  color: var(--midnight-60);
+  font-weight: 300;
+  margin-bottom: var(--space-2xl);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--midnight-100);
+  margin-top: var(--space-3xl);
+  margin-bottom: var(--space-lg);
+  letter-spacing: -0.01em;
+}
+
+.subsection-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--midnight-80);
+  margin-top: var(--space-2xl);
+  margin-bottom: var(--space-md);
+}
+
+.minor-title {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--midnight-80);
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-sm);
+}
+
+p {
+  margin-bottom: var(--space-lg);
+}
+
+strong {
+  font-weight: 600;
+  color: var(--midnight-100);
+}
+
+/* ========================================
+   Section Break (hr)
+   ======================================== */
+
+.section-break {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--midnight-20) 20%,
+    var(--midnight-20) 80%,
+    transparent
+  );
+  margin: var(--space-3xl) 0;
+}
+
+/* ========================================
+   Callout (blockquote)
+   ======================================== */
+
+.callout {
+  position: relative;
+  padding: var(--space-lg) var(--space-xl);
+  margin: var(--space-xl) 0;
+  background: var(--midnight-5);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent);
+}
+
+.callout p {
+  margin-bottom: var(--space-sm);
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+.callout strong {
+  color: var(--midnight-100);
+}
+
+/* ========================================
+   Tables
+   ======================================== */
+
+.table-wrapper {
+  margin: var(--space-xl) 0;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+thead {
+  background: var(--midnight-5);
+}
+
+th {
+  text-align: left;
+  padding: var(--space-md) var(--space-lg);
+  font-weight: 600;
+  color: var(--midnight-80);
+  border-bottom: 2px solid var(--midnight-20);
+}
+
+td {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--midnight-10);
+  vertical-align: top;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: var(--midnight-5);
+}
+
+/* ========================================
+   Lists
+   ======================================== */
+
+ul, ol {
+  margin-bottom: var(--space-lg);
+  padding-left: var(--space-xl);
+}
+
+li {
+  margin-bottom: var(--space-sm);
+}
+
+li::marker {
+  color: var(--midnight-40);
+}
+
+/* Checkbox-style lists */
+p:has(+ ul) + ul li {
+  list-style: none;
+  margin-left: calc(var(--space-xl) * -1);
+  padding-left: 0;
+}
+
+/* ========================================
+   Links
+   ======================================== */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--accent-light);
+  text-decoration: underline;
+}
+
+/* ========================================
+   Code
+   ======================================== */
+
+code {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.875em;
+  padding: 0.15em 0.4em;
+  background: var(--midnight-5);
+  border-radius: 4px;
+  color: var(--midnight-80);
+}
+
+/* ========================================
+   Illustrations
+   ======================================== */
+
+.illustration-container {
+  margin: var(--space-2xl) 0;
+  padding: var(--space-xl);
+  background: var(--midnight-5);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.illustration-container.full-width {
+  margin-left: calc(var(--space-xl) * -1);
+  margin-right: calc(var(--space-xl) * -1);
+  border-radius: 0;
+  background: linear-gradient(180deg, var(--white) 0%, var(--midnight-5) 20%, var(--midnight-5) 80%, var(--white) 100%);
+}
+
+.illustration {
+  max-width: 100%;
+  height: auto;
+}
+
+.illustration.flow-diagram {
+  width: 100%;
+  max-width: 700px;
+}
+
+.illustration.ai-code {
+  width: 100%;
+  max-width: 400px;
+}
+
+.illustration.cost-chart {
+  width: 100%;
+  max-width: 600px;
+}
+
+.illustration.build-process {
+  width: 100%;
+  max-width: 700px;
+}
+
+.illustration-caption {
+  margin-top: var(--space-md);
+  font-size: 0.875rem;
+  color: var(--midnight-40);
+  text-align: center;
+  font-style: italic;
+}
+
+/* Page break marker - hidden on screen */
+.page-break {
+  display: none;
+}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  /* Reset everything for print */
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-sizing: border-box !important;
+    max-width: 100% !important;
+  }
+
+  html, body {
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Main container */
+  .whitepaper {
+    display: block !important;
+    width: 100% !important;
+    min-height: auto !important;
+  }
+
+  /* Header */
+  .whitepaper-header {
+    position: relative !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 0 0 0.8cm 0 !important;
+    margin: 0 0 1cm 0 !important;
+    border-bottom: 1px solid #25313B !important;
+    background: none !important;
+  }
+
+  .logo svg {
+    height: 24px !important;
+  }
+
+  .header-meta {
+    font-size: 9pt !important;
+  }
+
+  /* Content area */
+  .whitepaper-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Hide footer */
+  .whitepaper-footer {
+    display: none !important;
+  }
+
+  /* Typography */
+  .title {
+    font-size: 26pt !important;
+    margin: 0 0 0.5cm 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .section-title {
+    font-size: 16pt !important;
+    margin: 1.2cm 0 0.5cm 0 !important;
+    page-break-after: avoid !important;
+  }
+
+  .subsection-title {
+    font-size: 13pt !important;
+    margin: 0.8cm 0 0.4cm 0 !important;
+    page-break-after: avoid !important;
+  }
+
+  .minor-title {
+    font-size: 11pt !important;
+    margin: 0.6cm 0 0.3cm 0 !important;
+  }
+
+  p {
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+    margin: 0 0 0.5cm 0 !important;
+    orphans: 3 !important;
+    widows: 3 !important;
+  }
+
+  /* Callouts */
+  .callout {
+    padding: 0.5cm 0.6cm !important;
+    margin: 0.6cm 0 !important;
+    background: #E9F3FC !important;
+    border-radius: 4px !important;
+    border-left: 3px solid #2563eb !important;
+    page-break-inside: avoid !important;
+  }
+
+  .callout p {
+    font-size: 10pt !important;
+    line-height: 1.5 !important;
+    margin-bottom: 0.3cm !important;
+  }
+
+  .callout p:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* Tables */
+  .table-wrapper {
+    margin: 0.6cm 0 !important;
+    overflow: visible !important;
+    page-break-inside: avoid !important;
+  }
+
+  table {
+    width: 100% !important;
+    font-size: 10pt !important;
+    table-layout: fixed !important;
+    page-break-inside: avoid !important;
+  }
+
+  th, td {
+    padding: 0.25cm 0.35cm !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    line-height: 1.4 !important;
+  }
+
+  th {
+    background: #E9F3FC !important;
+    font-size: 9pt !important;
+  }
+
+  /* Lists */
+  ul, ol {
+    margin: 0 0 0.5cm 0 !important;
+    padding-left: 0.6cm !important;
+  }
+
+  li {
+    font-size: 10pt !important;
+    line-height: 1.5 !important;
+    margin-bottom: 0.2cm !important;
+  }
+
+  /* Illustrations */
+  .illustration-container,
+  .illustration-container.full-width {
+    margin: 0.8cm 0 !important;
+    padding: 0.5cm !important;
+    background: #E9F3FC !important;
+    border-radius: 6px !important;
+    page-break-inside: avoid !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .illustration,
+  .illustration.flow-diagram,
+  .illustration.ai-code,
+  .illustration.cost-chart {
+    max-width: 100% !important;
+    max-height: 6cm !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  .illustration-caption {
+    font-size: 9pt !important;
+    margin-top: 0.3cm !important;
+    color: #4A5C77 !important;
+  }
+
+  /* Links */
+  a {
+    color: #25313B !important;
+    text-decoration: none !important;
+  }
+
+  /* Page breaks */
+  .page-break {
+    display: block !important;
+    page-break-before: always !important;
+    break-before: page !important;
+    height: 0 !important;
+  }
+
+  .section-break {
+    display: none !important;
+  }
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 768px) {
+  :root {
+    --page-padding: 1.25rem;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  table {
+    font-size: 0.875rem;
+  }
+
+  th, td {
+    padding: var(--space-sm) var(--space-md);
+  }
+}
