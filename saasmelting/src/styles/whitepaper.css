@@ -1,25 +1,25 @@
 /* ========================================
-   SaaS Melting Whitepaper — Buildo Style
+   ReportAId Whitepaper — Brand Style
    ======================================== */
 
 :root {
-  /* Buildo Colors */
-  --midnight-100: #1a2228;
-  --midnight-80: #25313B;
-  --midnight-60: #4A5C77;
-  --midnight-40: #7A8FA6;
-  --midnight-20: #B8C4D1;
-  --midnight-10: #D9E1E8;
-  --midnight-5: #E9F3FC;
+  /* ReportAId Colors */
+  --cyan: #19C6EB;
+  --cyan-dark: #0EA5C9;
+  --cyan-light: #97EEFA;
+  --cyan-bg: #E0F7FC;
+  --navy: #2D3749;
+  --navy-light: #4B5563;
+  --slate: #6B7280;
+  --slate-light: #9CA3AF;
+  --gray-100: #F3F4F6;
+  --gray-50: #F9FAFB;
   --white: #ffffff;
 
-  /* Accent */
-  --accent: #2563eb;
-  --accent-light: #3b82f6;
-
   /* Typography */
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
-  --font-body: 'Poppins', system-ui, sans-serif;
+  --font-display: 'Montserrat', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-accent: 'Space Grotesk', system-ui, sans-serif;
 
   /* Spacing */
   --space-xs: 0.25rem;
@@ -52,7 +52,7 @@ body {
   font-family: var(--font-body);
   font-weight: 400;
   line-height: 1.7;
-  color: var(--midnight-80);
+  color: var(--navy);
   background: var(--white);
 }
 
@@ -76,11 +76,11 @@ body {
   align-items: center;
   padding: var(--space-lg) var(--page-padding);
   background: var(--white);
-  border-bottom: 1px solid var(--midnight-10);
+  border-bottom: 1px solid var(--gray-100);
 }
 
 .logo {
-  color: var(--midnight-80);
+  color: var(--cyan);
 }
 
 .logo svg {
@@ -92,13 +92,14 @@ body {
   display: flex;
   gap: var(--space-md);
   font-size: 0.875rem;
-  color: var(--midnight-40);
+  color: var(--slate);
 }
 
 .doc-type {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 500;
+  color: var(--cyan);
 }
 
 /* Content */
@@ -113,8 +114,8 @@ body {
 /* Footer */
 .whitepaper-footer {
   padding: var(--space-xl) var(--page-padding);
-  border-top: 1px solid var(--midnight-10);
-  background: var(--midnight-5);
+  border-top: 1px solid var(--gray-100);
+  background: var(--gray-50);
 }
 
 .footer-content {
@@ -124,11 +125,11 @@ body {
   justify-content: center;
   gap: var(--space-sm);
   font-size: 0.875rem;
-  color: var(--midnight-40);
+  color: var(--slate);
 }
 
 .separator {
-  color: var(--midnight-20);
+  color: var(--slate-light);
 }
 
 /* ========================================
@@ -140,15 +141,16 @@ body {
   font-size: 3rem;
   font-weight: 700;
   line-height: 1.1;
-  color: var(--midnight-100);
+  color: var(--navy);
   margin-bottom: var(--space-md);
   letter-spacing: -0.02em;
 }
 
-.title + p {
+.title + p,
+.title + .section-title {
   font-size: 1.25rem;
-  color: var(--midnight-60);
-  font-weight: 300;
+  color: var(--slate);
+  font-weight: 400;
   margin-bottom: var(--space-2xl);
 }
 
@@ -156,7 +158,7 @@ body {
   font-family: var(--font-display);
   font-size: 1.75rem;
   font-weight: 600;
-  color: var(--midnight-100);
+  color: var(--navy);
   margin-top: var(--space-3xl);
   margin-bottom: var(--space-lg);
   letter-spacing: -0.01em;
@@ -166,7 +168,7 @@ body {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 600;
-  color: var(--midnight-80);
+  color: var(--navy-light);
   margin-top: var(--space-2xl);
   margin-bottom: var(--space-md);
 }
@@ -175,7 +177,7 @@ body {
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 600;
-  color: var(--midnight-80);
+  color: var(--navy-light);
   margin-top: var(--space-xl);
   margin-bottom: var(--space-sm);
 }
@@ -186,7 +188,12 @@ p {
 
 strong {
   font-weight: 600;
-  color: var(--midnight-100);
+  color: var(--navy);
+}
+
+em {
+  font-style: italic;
+  color: var(--navy-light);
 }
 
 /* ========================================
@@ -198,8 +205,8 @@ strong {
   background: linear-gradient(
     to right,
     transparent,
-    var(--midnight-20) 20%,
-    var(--midnight-20) 80%,
+    var(--gray-100) 20%,
+    var(--gray-100) 80%,
     transparent
   );
   margin: var(--space-3xl) 0;
@@ -213,13 +220,14 @@ strong {
   position: relative;
   padding: var(--space-lg) var(--space-xl);
   margin: var(--space-xl) 0;
-  background: var(--midnight-5);
-  border-radius: 8px;
-  border-left: 4px solid var(--accent);
+  background: linear-gradient(135deg, var(--cyan-light) 0%, var(--gray-50) 100%);
+  border-radius: 12px;
+  border-left: 4px solid var(--cyan);
 }
 
 .callout p {
   margin-bottom: var(--space-sm);
+  font-size: 1.1rem;
 }
 
 .callout p:last-child {
@@ -227,7 +235,7 @@ strong {
 }
 
 .callout strong {
-  color: var(--midnight-100);
+  color: var(--cyan-dark);
 }
 
 /* ========================================
@@ -246,20 +254,20 @@ table {
 }
 
 thead {
-  background: var(--midnight-5);
+  background: var(--cyan);
 }
 
 th {
   text-align: left;
   padding: var(--space-md) var(--space-lg);
   font-weight: 600;
-  color: var(--midnight-80);
-  border-bottom: 2px solid var(--midnight-20);
+  color: var(--white);
+  border-bottom: 2px solid var(--cyan-dark);
 }
 
 td {
   padding: var(--space-md) var(--space-lg);
-  border-bottom: 1px solid var(--midnight-10);
+  border-bottom: 1px solid var(--gray-100);
   vertical-align: top;
 }
 
@@ -268,7 +276,7 @@ tr:last-child td {
 }
 
 tbody tr:hover {
-  background: var(--midnight-5);
+  background: var(--gray-50);
 }
 
 /* ========================================
@@ -285,14 +293,7 @@ li {
 }
 
 li::marker {
-  color: var(--midnight-40);
-}
-
-/* Checkbox-style lists */
-p:has(+ ul) + ul li {
-  list-style: none;
-  margin-left: calc(var(--space-xl) * -1);
-  padding-left: 0;
+  color: var(--cyan);
 }
 
 /* ========================================
@@ -300,15 +301,16 @@ p:has(+ ul) + ul li {
    ======================================== */
 
 a {
-  color: var(--accent);
+  color: var(--navy);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
   transition: color 0.15s ease;
+  border-bottom: 1px solid var(--cyan);
 }
 
 a:hover {
-  color: var(--accent-light);
-  text-decoration: underline;
+  color: var(--cyan-dark);
+  border-bottom-color: var(--cyan-dark);
 }
 
 /* ========================================
@@ -319,9 +321,9 @@ code {
   font-family: 'SF Mono', 'Fira Code', monospace;
   font-size: 0.875em;
   padding: 0.15em 0.4em;
-  background: var(--midnight-5);
+  background: var(--gray-100);
   border-radius: 4px;
-  color: var(--midnight-80);
+  color: var(--navy-light);
 }
 
 /* ========================================
@@ -331,8 +333,8 @@ code {
 .illustration-container {
   margin: var(--space-2xl) 0;
   padding: var(--space-xl);
-  background: var(--midnight-5);
-  border-radius: 12px;
+  background: var(--gray-50);
+  border-radius: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -342,7 +344,7 @@ code {
   margin-left: calc(var(--space-xl) * -1);
   margin-right: calc(var(--space-xl) * -1);
   border-radius: 0;
-  background: linear-gradient(180deg, var(--white) 0%, var(--midnight-5) 20%, var(--midnight-5) 80%, var(--white) 100%);
+  background: linear-gradient(180deg, var(--white) 0%, var(--gray-50) 20%, var(--gray-50) 80%, var(--white) 100%);
 }
 
 .illustration {
@@ -350,30 +352,10 @@ code {
   height: auto;
 }
 
-.illustration.flow-diagram {
-  width: 100%;
-  max-width: 700px;
-}
-
-.illustration.ai-code {
-  width: 100%;
-  max-width: 400px;
-}
-
-.illustration.cost-chart {
-  width: 100%;
-  max-width: 600px;
-}
-
-.illustration.build-process {
-  width: 100%;
-  max-width: 700px;
-}
-
 .illustration-caption {
   margin-top: var(--space-md);
   font-size: 0.875rem;
-  color: var(--midnight-40);
+  color: var(--slate);
   text-align: center;
   font-style: italic;
 }
@@ -420,7 +402,7 @@ code {
     align-items: center !important;
     padding: 0 0 0.8cm 0 !important;
     margin: 0 0 1cm 0 !important;
-    border-bottom: 1px solid #25313B !important;
+    border-bottom: 2px solid #19C6EB !important;
     background: none !important;
   }
 
@@ -430,6 +412,10 @@ code {
 
   .header-meta {
     font-size: 9pt !important;
+  }
+
+  .doc-type {
+    color: #19C6EB !important;
   }
 
   /* Content area */
@@ -447,15 +433,17 @@ code {
 
   /* Typography */
   .title {
-    font-size: 26pt !important;
+    font-size: 28pt !important;
     margin: 0 0 0.5cm 0 !important;
     line-height: 1.2 !important;
+    color: #1E293B !important;
   }
 
   .section-title {
     font-size: 16pt !important;
     margin: 1.2cm 0 0.5cm 0 !important;
     page-break-after: avoid !important;
+    color: #1E293B !important;
   }
 
   .subsection-title {
@@ -481,20 +469,24 @@ code {
   .callout {
     padding: 0.5cm 0.6cm !important;
     margin: 0.6cm 0 !important;
-    background: #E9F3FC !important;
-    border-radius: 4px !important;
-    border-left: 3px solid #2563eb !important;
+    background: #E0F7FC !important;
+    border-radius: 8px !important;
+    border-left: 4px solid #19C6EB !important;
     page-break-inside: avoid !important;
   }
 
   .callout p {
-    font-size: 10pt !important;
+    font-size: 11pt !important;
     line-height: 1.5 !important;
     margin-bottom: 0.3cm !important;
   }
 
   .callout p:last-child {
     margin-bottom: 0 !important;
+  }
+
+  .callout strong {
+    color: #0EA5C9 !important;
   }
 
   /* Tables */
@@ -519,8 +511,9 @@ code {
   }
 
   th {
-    background: #E9F3FC !important;
-    font-size: 9pt !important;
+    background: #19C6EB !important;
+    color: white !important;
+    font-size: 10pt !important;
   }
 
   /* Lists */
@@ -540,18 +533,15 @@ code {
   .illustration-container.full-width {
     margin: 0.8cm 0 !important;
     padding: 0.5cm !important;
-    background: #E9F3FC !important;
-    border-radius: 6px !important;
+    background: #F8FAFC !important;
+    border-radius: 8px !important;
     page-break-inside: avoid !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
   }
 
-  .illustration,
-  .illustration.flow-diagram,
-  .illustration.ai-code,
-  .illustration.cost-chart {
+  .illustration {
     max-width: 100% !important;
     max-height: 6cm !important;
     width: auto !important;
@@ -561,13 +551,14 @@ code {
   .illustration-caption {
     font-size: 9pt !important;
     margin-top: 0.3cm !important;
-    color: #4A5C77 !important;
+    color: #64748B !important;
   }
 
   /* Links */
   a {
-    color: #25313B !important;
+    color: #2D3749 !important;
     text-decoration: none !important;
+    border-bottom: 1px solid #19C6EB !important;
   }
 
   /* Page breaks */

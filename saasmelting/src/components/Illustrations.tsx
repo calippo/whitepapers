@@ -1,240 +1,226 @@
-export function FlowDiagram() {
+// ReportAId PLTV Whitepaper Illustrations
+
+const cyan = '#19C6EB'
+const cyanDark = '#0EA5C9'
+const cyanLight = '#97EEFA'
+const cyanBg = '#E0F7FC'
+const navy = '#2D3749'
+const slate = '#6B7280'
+const gray = '#F3F4F6'
+
+export function PatientGapIllustration() {
   return (
-    <svg viewBox="0 0 700 180" className="illustration flow-diagram">
-      {/* Phase 1 */}
+    <svg viewBox="0 0 600 200" className="illustration">
+      {/* Left side: New Business (bright) */}
       <g>
-        <rect x="20" y="40" width="280" height="100" rx="12" fill="#E9F3FC" stroke="#4A5C77" strokeWidth="2" />
-        <text x="160" y="75" textAnchor="middle" fill="#25313B" fontSize="14" fontWeight="600">Fase 1</text>
-        <text x="160" y="100" textAnchor="middle" fill="#25313B" fontSize="18" fontWeight="700">Assessment</text>
-        <text x="160" y="125" textAnchor="middle" fill="#4A5C77" fontSize="13">Business Case & ROI</text>
+        <rect x="20" y="40" width="160" height="120" rx="12" fill={cyan} />
+        <text x="100" y="85" textAnchor="middle" fill="white" fontSize="14" fontWeight="600">New Business</text>
+        <text x="100" y="110" textAnchor="middle" fill="white" fontSize="32" fontWeight="700">100%</text>
+        <text x="100" y="135" textAnchor="middle" fill="white" fontSize="11" opacity="0.9">pazienti acquisiti</text>
+      </g>
+
+      {/* Arrow with leak */}
+      <g>
+        <path d="M200 100 L280 100" stroke={slate} strokeWidth="3" strokeDasharray="8 4" />
+        <polygon points="280,100 270,94 270,106" fill={slate} />
+
+        {/* Leak drops */}
+        <circle cx="220" cy="130" r="6" fill="#EF4444" opacity="0.6" />
+        <circle cx="240" cy="145" r="8" fill="#EF4444" opacity="0.5" />
+        <circle cx="260" cy="135" r="5" fill="#EF4444" opacity="0.7" />
+        <text x="240" y="175" textAnchor="middle" fill="#EF4444" fontSize="10" fontWeight="600">70% persi</text>
+      </g>
+
+      {/* Middle: The Void */}
+      <g>
+        <rect x="300" y="50" width="100" height="100" rx="8" fill={gray} stroke={slate} strokeWidth="2" strokeDasharray="4 4" />
+        <text x="350" y="95" textAnchor="middle" fill={slate} fontSize="11" fontWeight="600">Operational</text>
+        <text x="350" y="112" textAnchor="middle" fill={slate} fontSize="11" fontWeight="600">Void</text>
+        <text x="350" y="135" textAnchor="middle" fill={slate} fontSize="9">?</text>
+      </g>
+
+      {/* Arrow to recurring */}
+      <g>
+        <path d="M420 100 L480 100" stroke={slate} strokeWidth="2" strokeDasharray="8 4" />
+        <polygon points="480,100 470,94 470,106" fill={slate} />
+      </g>
+
+      {/* Right side: Recurring Business (dim) */}
+      <g>
+        <rect x="500" y="60" width="80" height="80" rx="8" fill={gray} stroke={slate} strokeWidth="1" />
+        <text x="540" y="95" textAnchor="middle" fill={slate} fontSize="11" fontWeight="500">Recurring</text>
+        <text x="540" y="115" textAnchor="middle" fill={slate} fontSize="18" fontWeight="600">30%</text>
+      </g>
+    </svg>
+  )
+}
+
+export function DataProblemIllustration() {
+  return (
+    <svg viewBox="0 0 600 180" className="illustration">
+      {/* Unstructured data pile */}
+      <g>
+        {/* PDF icons scattered */}
+        <rect x="40" y="60" width="50" height="65" rx="4" fill={gray} stroke={slate} strokeWidth="1" transform="rotate(-5 65 92)" />
+        <rect x="70" y="50" width="50" height="65" rx="4" fill={gray} stroke={slate} strokeWidth="1" transform="rotate(8 95 82)" />
+        <rect x="55" y="70" width="50" height="65" rx="4" fill={gray} stroke={slate} strokeWidth="1" transform="rotate(-2 80 102)" />
+        <rect x="90" y="65" width="50" height="65" rx="4" fill={gray} stroke={slate} strokeWidth="1" transform="rotate(3 115 97)" />
+
+        <text x="80" y="160" textAnchor="middle" fill={navy} fontSize="12" fontWeight="600">80% dati</text>
+        <text x="80" y="175" textAnchor="middle" fill={slate} fontSize="10">non strutturati</text>
+      </g>
+
+      {/* Barrier */}
+      <g>
+        <rect x="180" y="30" width="8" height="130" fill="#EF4444" rx="2" />
+        <text x="184" y="20" textAnchor="middle" fill="#EF4444" fontSize="10" fontWeight="600">BLOCCO</text>
+      </g>
+
+      {/* Traditional systems */}
+      <g>
+        <rect x="230" y="50" width="120" height="90" rx="8" fill={gray} stroke={slate} strokeWidth="1" />
+        <text x="290" y="80" textAnchor="middle" fill={slate} fontSize="10" fontWeight="500">RIS / PACS / CUP</text>
+        <text x="290" y="100" textAnchor="middle" fill={slate} fontSize="9">Sistemi Gestionali</text>
+
+        {/* X marks */}
+        <g stroke="#EF4444" strokeWidth="2">
+          <line x1="260" y1="115" x2="275" y2="130" />
+          <line x1="275" y1="115" x2="260" y2="130" />
+          <line x1="305" y1="115" x2="320" y2="130" />
+          <line x1="320" y1="115" x2="305" y2="130" />
+        </g>
+      </g>
+
+      {/* Arrow blocked */}
+      <g>
+        <path d="M370 95 L420 95" stroke={slate} strokeWidth="2" strokeDasharray="4 4" />
+      </g>
+
+      {/* Automation (grayed out) */}
+      <g opacity="0.4">
+        <rect x="440" y="60" width="130" height="70" rx="8" fill={gray} stroke={slate} strokeWidth="1" />
+        <text x="505" y="90" textAnchor="middle" fill={slate} fontSize="11">Automazione</text>
+        <text x="505" y="108" textAnchor="middle" fill={slate} fontSize="10">impossibile</text>
+      </g>
+    </svg>
+  )
+}
+
+export function AIExtractionIllustration() {
+  return (
+    <svg viewBox="0 0 600 200" className="illustration">
+      {/* Medical Report */}
+      <g>
+        <rect x="30" y="30" width="140" height="140" rx="8" fill="white" stroke={slate} strokeWidth="2" />
+        {/* Report lines */}
+        <rect x="45" y="50" width="80" height="6" rx="2" fill={slate} opacity="0.3" />
+        <rect x="45" y="65" width="110" height="6" rx="2" fill={slate} opacity="0.3" />
+        <rect x="45" y="80" width="90" height="6" rx="2" fill={cyan} opacity="0.6" />
+        <rect x="45" y="95" width="100" height="6" rx="2" fill={slate} opacity="0.3" />
+        <rect x="45" y="110" width="70" height="6" rx="2" fill={cyan} opacity="0.6" />
+        <rect x="45" y="125" width="95" height="6" rx="2" fill={slate} opacity="0.3" />
+        <rect x="45" y="140" width="85" height="6" rx="2" fill={cyan} opacity="0.6" />
+        <text x="100" y="165" textAnchor="middle" fill={navy} fontSize="10" fontWeight="500">Referto PDF</text>
+      </g>
+
+      {/* AI Processing */}
+      <g>
+        <circle cx="300" cy="100" r="50" fill={cyan} />
+        <circle cx="300" cy="100" r="35" fill="white" />
+        <circle cx="300" cy="100" r="20" fill={cyan} />
+        {/* AI brain pattern */}
+        <path d="M285 100 Q300 85 315 100 Q300 115 285 100" fill="none" stroke={cyanDark} strokeWidth="2" />
+
+        {/* Connecting lines */}
+        <line x1="170" y1="100" x2="250" y2="100" stroke={cyan} strokeWidth="2" />
+        <line x1="350" y1="100" x2="420" y2="60" stroke={cyan} strokeWidth="2" />
+        <line x1="350" y1="100" x2="420" y2="100" stroke={cyan} strokeWidth="2" />
+        <line x1="350" y1="100" x2="420" y2="140" stroke={cyan} strokeWidth="2" />
+
+        <text x="300" y="170" textAnchor="middle" fill={navy} fontSize="11" fontWeight="600">ReportAId AI</text>
+      </g>
+
+      {/* Extracted data */}
+      <g>
+        <rect x="430" y="35" width="140" height="35" rx="6" fill={cyanBg} stroke={cyan} strokeWidth="2" />
+        <text x="500" y="57" textAnchor="middle" fill={navy} fontSize="10" fontWeight="600">Diagnosi</text>
+
+        <rect x="430" y="80" width="140" height="35" rx="6" fill={cyanBg} stroke={cyan} strokeWidth="2" />
+        <text x="500" y="102" textAnchor="middle" fill={navy} fontSize="10" fontWeight="600">Prescrizioni</text>
+
+        <rect x="430" y="125" width="140" height="35" rx="6" fill={cyanBg} stroke={cyan} strokeWidth="2" />
+        <text x="500" y="147" textAnchor="middle" fill={navy} fontSize="10" fontWeight="600">Follow-up: 12 mesi</text>
+      </g>
+    </svg>
+  )
+}
+
+export function BusinessImpactIllustration() {
+  return (
+    <svg viewBox="0 0 600 220" className="illustration">
+      {/* Before: Lost patients */}
+      <g>
+        <text x="140" y="25" textAnchor="middle" fill={navy} fontSize="12" fontWeight="600">PRIMA</text>
+
+        {/* Funnel losing patients */}
+        <path d="M60 50 L220 50 L180 180 L100 180 Z" fill={gray} stroke={slate} strokeWidth="1" />
+
+        {/* Patients falling out */}
+        <circle cx="70" cy="100" r="8" fill="#EF4444" opacity="0.6" />
+        <circle cx="50" cy="130" r="6" fill="#EF4444" opacity="0.5" />
+        <circle cx="210" cy="110" r="7" fill="#EF4444" opacity="0.6" />
+        <circle cx="225" cy="140" r="5" fill="#EF4444" opacity="0.5" />
+
+        <text x="140" y="125" textAnchor="middle" fill={slate} fontSize="24" fontWeight="700">70%</text>
+        <text x="140" y="145" textAnchor="middle" fill={slate} fontSize="10">persi</text>
+
+        <text x="140" y="200" textAnchor="middle" fill="#EF4444" fontSize="10" fontWeight="500">Pazienti non tornano</text>
       </g>
 
       {/* Arrow */}
       <g>
-        <path d="M320 90 L380 90" stroke="#4A5C77" strokeWidth="2" strokeDasharray="6 4" />
-        <polygon points="380,90 370,85 370,95" fill="#4A5C77" />
-        <text x="350" y="75" textAnchor="middle" fill="#4A5C77" fontSize="11">se conviene</text>
+        <path d="M260 115 L340 115" stroke={cyan} strokeWidth="3" />
+        <polygon points="340,115 330,108 330,122" fill={cyan} />
+        <text x="300" y="100" textAnchor="middle" fill={cyan} fontSize="10" fontWeight="600">ReportAId</text>
       </g>
 
-      {/* Phase 2 */}
+      {/* After: Retained patients */}
       <g>
-        <rect x="400" y="40" width="280" height="100" rx="12" fill="#25313B" stroke="#25313B" strokeWidth="2" />
-        <text x="540" y="75" textAnchor="middle" fill="#E9F3FC" fontSize="14" fontWeight="600">Fase 2</text>
-        <text x="540" y="100" textAnchor="middle" fill="#ffffff" fontSize="18" fontWeight="700">Build AI-Driven</text>
-        <text x="540" y="125" textAnchor="middle" fill="#B8C4D1" fontSize="13">Sviluppo & Migrazione</text>
-      </g>
+        <text x="460" y="25" textAnchor="middle" fill={navy} fontSize="12" fontWeight="600">DOPO</text>
 
-      {/* Decision diamond */}
-      <g transform="translate(350, 150)">
-        <polygon points="0,-15 20,0 0,15 -20,0" fill="#4A5C77" />
+        {/* Healthy funnel */}
+        <path d="M380 50 L540 50 L500 180 L420 180 Z" fill={cyanBg} stroke={cyan} strokeWidth="2" />
+
+        {/* Retained indicator */}
+        <text x="460" y="105" textAnchor="middle" fill={navy} fontSize="11" fontWeight="600">+21%</text>
+        <text x="460" y="125" textAnchor="middle" fill={navy} fontSize="22" fontWeight="700">recurring</text>
+
+        {/* Happy indicators */}
+        <circle cx="420" cy="160" r="6" fill={cyan} />
+        <circle cx="440" cy="165" r="6" fill={cyan} />
+        <circle cx="460" cy="163" r="6" fill={cyan} />
+        <circle cx="480" cy="165" r="6" fill={cyan} />
+        <circle cx="500" cy="160" r="6" fill={cyan} />
+
+        <text x="460" y="200" textAnchor="middle" fill={cyan} fontSize="10" fontWeight="500">Pazienti fidelizzati</text>
       </g>
     </svg>
   )
+}
+
+// Keep legacy exports for compatibility
+export function FlowDiagram() {
+  return <PatientGapIllustration />
 }
 
 export function AICodeIllustration() {
-  return (
-    <svg viewBox="0 0 400 240" className="illustration ai-code">
-      {/* Code window */}
-      <g>
-        <rect x="40" y="20" width="200" height="160" rx="8" fill="#25313B" />
-        {/* Window dots */}
-        <circle cx="58" cy="38" r="5" fill="#E9F3FC" opacity="0.4" />
-        <circle cx="75" cy="38" r="5" fill="#E9F3FC" opacity="0.4" />
-        <circle cx="92" cy="38" r="5" fill="#E9F3FC" opacity="0.4" />
-
-        {/* Code lines */}
-        <rect x="55" y="60" width="80" height="8" rx="2" fill="#4A5C77" />
-        <rect x="55" y="76" width="120" height="8" rx="2" fill="#2563eb" opacity="0.7" />
-        <rect x="55" y="92" width="100" height="8" rx="2" fill="#4A5C77" />
-        <rect x="70" y="108" width="90" height="8" rx="2" fill="#4A5C77" opacity="0.6" />
-        <rect x="70" y="124" width="70" height="8" rx="2" fill="#2563eb" opacity="0.5" />
-        <rect x="55" y="140" width="60" height="8" rx="2" fill="#4A5C77" />
-        <rect x="55" y="156" width="110" height="8" rx="2" fill="#4A5C77" opacity="0.4" />
-      </g>
-
-      {/* AI Brain / Chip */}
-      <g transform="translate(300, 100)">
-        {/* Central chip */}
-        <rect x="-40" y="-40" width="80" height="80" rx="8" fill="#E9F3FC" stroke="#4A5C77" strokeWidth="2" />
-
-        {/* Inner circuit pattern */}
-        <circle cx="0" cy="0" r="20" fill="none" stroke="#2563eb" strokeWidth="2" />
-        <circle cx="0" cy="0" r="8" fill="#2563eb" />
-
-        {/* Connection lines */}
-        <line x1="-40" y1="0" x2="-55" y2="0" stroke="#4A5C77" strokeWidth="2" />
-        <line x1="40" y1="0" x2="55" y2="0" stroke="#4A5C77" strokeWidth="2" />
-        <line x1="0" y1="-40" x2="0" y2="-55" stroke="#4A5C77" strokeWidth="2" />
-        <line x1="0" y1="40" x2="0" y2="55" stroke="#4A5C77" strokeWidth="2" />
-
-        {/* Corner connections */}
-        <line x1="-28" y1="-40" x2="-28" y2="-50" stroke="#4A5C77" strokeWidth="1.5" />
-        <line x1="28" y1="-40" x2="28" y2="-50" stroke="#4A5C77" strokeWidth="1.5" />
-        <line x1="-28" y1="40" x2="-28" y2="50" stroke="#4A5C77" strokeWidth="1.5" />
-        <line x1="28" y1="40" x2="28" y2="50" stroke="#4A5C77" strokeWidth="1.5" />
-
-        {/* Dots at ends */}
-        <circle cx="-55" cy="0" r="4" fill="#4A5C77" />
-        <circle cx="55" cy="0" r="4" fill="#4A5C77" />
-        <circle cx="0" cy="-55" r="4" fill="#4A5C77" />
-        <circle cx="0" cy="55" r="4" fill="#4A5C77" />
-      </g>
-
-      {/* Connecting flow */}
-      <g>
-        <path
-          d="M240 100 Q260 100 270 100"
-          stroke="#2563eb"
-          strokeWidth="2"
-          fill="none"
-          strokeDasharray="4 3"
-        />
-        <animateMotion dur="2s" repeatCount="indefinite">
-          <mpath href="#flowPath" />
-        </animateMotion>
-      </g>
-
-      {/* Sparkles */}
-      <g fill="#2563eb">
-        <circle cx="270" cy="60" r="3" opacity="0.6" />
-        <circle cx="285" cy="140" r="2" opacity="0.4" />
-        <circle cx="255" cy="150" r="2.5" opacity="0.5" />
-      </g>
-    </svg>
-  )
-}
-
-export function BuildProcessDiagram() {
-  return (
-    <svg viewBox="0 0 700 260" className="illustration build-process">
-      {/* Three pillars */}
-
-      {/* Pillar 1: AI-First Development */}
-      <g>
-        <rect x="20" y="20" width="200" height="120" rx="8" fill="#25313B" />
-        {/* AI icon */}
-        <circle cx="120" cy="55" r="18" fill="none" stroke="#2563eb" strokeWidth="2" />
-        <circle cx="120" cy="55" r="6" fill="#2563eb" />
-        <line x1="102" y1="55" x2="93" y2="55" stroke="#2563eb" strokeWidth="2" />
-        <line x1="138" y1="55" x2="147" y2="55" stroke="#2563eb" strokeWidth="2" />
-        <line x1="120" y1="37" x2="120" y2="28" stroke="#2563eb" strokeWidth="2" />
-        <line x1="120" y1="73" x2="120" y2="82" stroke="#2563eb" strokeWidth="2" />
-        <text x="120" y="105" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="600">AI-First</text>
-        <text x="120" y="120" textAnchor="middle" fill="#B8C4D1" fontSize="10">Development</text>
-      </g>
-
-      {/* Pillar 2: Architettura Moderna */}
-      <g>
-        <rect x="250" y="20" width="200" height="120" rx="8" fill="#25313B" />
-        {/* Cloud/Architecture icon */}
-        <path d="M320 45 L320 70 M300 55 L340 55 M290 70 L350 70 L350 75 L290 75 Z"
-              stroke="#2563eb" strokeWidth="2" fill="none" />
-        <rect x="295" y="75" width="15" height="8" fill="#2563eb" opacity="0.6" />
-        <rect x="315" y="75" width="15" height="8" fill="#2563eb" opacity="0.8" />
-        <rect x="335" y="75" width="15" height="8" fill="#2563eb" opacity="0.6" />
-        <text x="350" y="105" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="600">Architettura</text>
-        <text x="350" y="120" textAnchor="middle" fill="#B8C4D1" fontSize="10">Moderna</text>
-      </g>
-
-      {/* Pillar 3: Migrazione Gestita */}
-      <g>
-        <rect x="480" y="20" width="200" height="120" rx="8" fill="#25313B" />
-        {/* Migration arrow icon */}
-        <rect x="530" y="45" width="40" height="25" rx="4" fill="none" stroke="#4A5C77" strokeWidth="2" />
-        <path d="M585 57 L610 57 M600 47 L610 57 L600 67" stroke="#2563eb" strokeWidth="2" fill="none" />
-        <rect x="615" y="45" width="40" height="25" rx="4" fill="none" stroke="#2563eb" strokeWidth="2" />
-        <text x="580" y="105" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="600">Migrazione</text>
-        <text x="580" y="120" textAnchor="middle" fill="#B8C4D1" fontSize="10">Gestita</text>
-      </g>
-
-      {/* Connecting line */}
-      <line x1="350" y1="140" x2="350" y2="160" stroke="#4A5C77" strokeWidth="2" />
-
-      {/* Go-live label */}
-      <text x="350" y="175" textAnchor="middle" fill="#4A5C77" fontSize="10" fontWeight="600">GO-LIVE</text>
-
-      {/* Fork to two options */}
-      <path d="M350 180 L350 190 M350 190 L200 190 L200 200 M350 190 L500 190 L500 200"
-            stroke="#4A5C77" strokeWidth="2" fill="none" />
-
-      {/* Option 1: Handoff */}
-      <g>
-        <rect x="100" y="200" width="200" height="45" rx="6" fill="#E9F3FC" stroke="#4A5C77" strokeWidth="1" />
-        <text x="200" y="225" textAnchor="middle" fill="#25313B" fontSize="11" fontWeight="600">Handoff completo</text>
-        <text x="200" y="238" textAnchor="middle" fill="#4A5C77" fontSize="9">Ownership al cliente</text>
-      </g>
-
-      {/* Option 2: Manutenzione */}
-      <g>
-        <rect x="400" y="200" width="200" height="45" rx="6" fill="#E9F3FC" stroke="#4A5C77" strokeWidth="1" />
-        <text x="500" y="225" textAnchor="middle" fill="#25313B" fontSize="11" fontWeight="600">Manutenzione gestita</text>
-        <text x="500" y="238" textAnchor="middle" fill="#4A5C77" fontSize="9">Continuità con Buildo</text>
-      </g>
-
-      {/* OR label */}
-      <circle cx="350" cy="222" r="12" fill="#ffffff" stroke="#4A5C77" strokeWidth="1" />
-      <text x="350" y="226" textAnchor="middle" fill="#4A5C77" fontSize="9" fontWeight="600">o</text>
-    </svg>
-  )
+  return <AIExtractionIllustration />
 }
 
 export function CostComparisonChart() {
-  return (
-    <svg viewBox="0 0 600 280" className="illustration cost-chart">
-      {/* Y axis */}
-      <line x1="60" y1="30" x2="60" y2="220" stroke="#B8C4D1" strokeWidth="1" />
+  return <BusinessImpactIllustration />
+}
 
-      {/* X axis */}
-      <line x1="60" y1="220" x2="560" y2="220" stroke="#B8C4D1" strokeWidth="1" />
-
-      {/* Y axis label */}
-      <text x="25" y="125" textAnchor="middle" fill="#4A5C77" fontSize="12" transform="rotate(-90, 25, 125)">Costo cumulativo</text>
-
-      {/* X axis labels */}
-      <text x="100" y="245" textAnchor="middle" fill="#4A5C77" fontSize="11">Anno 1</text>
-      <text x="200" y="245" textAnchor="middle" fill="#4A5C77" fontSize="11">Anno 2</text>
-      <text x="300" y="245" textAnchor="middle" fill="#4A5C77" fontSize="11">Anno 3</text>
-      <text x="400" y="245" textAnchor="middle" fill="#4A5C77" fontSize="11">Anno 4</text>
-      <text x="500" y="245" textAnchor="middle" fill="#4A5C77" fontSize="11">Anno 5</text>
-
-      {/* SaaS line (steeper, continuous cost) */}
-      <path
-        d="M60 200 L160 160 L260 120 L360 80 L460 40 L560 0"
-        stroke="#ef4444"
-        strokeWidth="3"
-        fill="none"
-        strokeLinecap="round"
-      />
-
-      {/* Custom line (initial spike, then flatter) */}
-      <path
-        d="M60 200 L100 140 L160 130 L260 110 L360 90 L460 70 L560 50"
-        stroke="#2563eb"
-        strokeWidth="3"
-        fill="none"
-        strokeLinecap="round"
-      />
-
-      {/* Break-even point */}
-      <circle cx="200" cy="120" r="6" fill="#25313B" />
-      <text x="200" y="105" textAnchor="middle" fill="#25313B" fontSize="11" fontWeight="600">Break-even</text>
-
-      {/* Savings area (simplified) */}
-      <path
-        d="M200 120 L260 120 L260 110 L200 120"
-        fill="#2563eb"
-        opacity="0.1"
-      />
-
-      {/* Legend */}
-      <g transform="translate(400, 260)">
-        <line x1="0" y1="0" x2="30" y2="0" stroke="#ef4444" strokeWidth="3" />
-        <text x="40" y="4" fill="#4A5C77" fontSize="11">SaaS</text>
-
-        <line x1="100" y1="0" x2="130" y2="0" stroke="#2563eb" strokeWidth="3" />
-        <text x="140" y="4" fill="#4A5C77" fontSize="11">Custom</text>
-      </g>
-    </svg>
-  )
+export function BuildProcessDiagram() {
+  return <DataProblemIllustration />
 }

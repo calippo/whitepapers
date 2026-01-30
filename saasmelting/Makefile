@@ -1,6 +1,6 @@
 .PHONY: pdf dev install clean
 
-PDF_OUTPUT = SaaS_Melting_Whitepaper.pdf
+PDF_OUTPUT = ReportAId_PLTV_Whitepaper.pdf
 PORT ?= 5173
 
 # Install dependencies (including Playwright browser)

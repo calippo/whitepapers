@@ -1,174 +1,125 @@
-# SaaS Melting
+# The Patient Lifetime Value (PLTV)
 
-## Riconquista il controllo sulla tua infrastruttura digitale
-
----
-
-### Il dilemma strategico del software in affitto
-
-Negli ultimi dieci anni, il modello SaaS ha permesso alle grandi organizzazioni di accelerare la digitalizzazione senza investimenti infrastrutturali. Una scelta razionale, in un contesto dove costruire internamente significava tempi lunghi e costi certi.
-
-Ma questa scelta ha un prezzo che emerge nel tempo: **dipendenza crescente da vendor esterni su processi core**.
-
-Il meccanismo è subdolo. Il pricing "a consumo" sembra allineare gli interessi — paghi solo quello che usi. In realtà, lega i costi IT alla crescita del business: ogni nuovo paziente, ogni transazione, ogni utente diventa un pedaggio. Quello che sembrava flessibilità si rivela un vincolo strutturale alla marginalità.
-
-> **Un esempio concreto:**
-> Un CRM ospedaliero per comunicazioni con i pazienti applica un markup del 60% su ogni SMS e WhatsApp inviato. Su 10 milioni di messaggi annui, sono €300K di margine catturato dal vendor — solo sulla messaggistica. A cui si aggiunge il canone piattaforma. Il costo totale supera il milione di euro l'anno per una funzionalità che, in fondo, è commodity.
-
-La domanda strategica non è più "SaaS o on-premise?" ma: **su quali capability vogliamo mantenere controllo e ownership?**
+## Il valore nascosto nel journey of care
 
 ---
 
-### Una finestra di opportunità
+## Executive Summary
 
-Fino a ieri, la risposta era quasi sempre "meglio affittare". I costi di sviluppo custom superavano anni di canoni SaaS. Il trade-off era chiaro.
+Le strutture sanitarie moderne eccellono nell'acquisizione di nuovi pazienti ("New Business") ma falliscono sistematicamente nella fidelizzazione ("Recurring Business") a causa di un **Operational Void**: l'incapacità di trasformare i dati clinici non strutturati in azioni successive concrete.
 
-**Oggi quell'equilibrio si sta spostando.**
+ReportAId colma questo vuoto utilizzando l'AI per convertire l'intento clinico in percorsi di cura automatizzati, trasformando la medicina episodica in un Patient Journey continuo.
 
-L'AI generativa sta comprimendo tempi e costi dello sviluppo software. Non sappiamo ancora esattamente di quanto — le stime variano e il campo evolve rapidamente. Ma la direzione è inequivocabile, e il divario continuerà ad allargarsi.
-
-Per i CIO, questo apre uno spazio di manovra nuovo: **riesaminare il portafoglio SaaS con un'ottica diversa**. Non per tornare indietro, ma per fare scelte più consapevoli su cosa tenere in outsourcing e cosa riportare sotto controllo diretto.
-
-Buildo propone un approccio strutturato per questa analisi: valutiamo insieme, con dati alla mano, se e quando **costruire diventa più conveniente che affittare**.
-
-<!--ILLUSTRATION:ai-code-->
+<!--ILLUSTRATION:patient-gap-->
 
 <!--PAGEBREAK-->
 
-## Il servizio: SaaS Melting
+## I. Il problema sommerso: l'emorragia di fiducia
 
-Un framework decisionale per valutare il portafoglio SaaS e, dove il business case lo giustifica, costruire alternative proprietarie.
+### Il vuoto istituzionale ed emotivo del paziente
 
-<!--ILLUSTRATION:flow-->
+**La scomparsa del "Medico di Famiglia":** Il paziente oggi è orfano di una guida. Il declino della medicina territoriale ha creato un vuoto di fiducia. Il paziente non vuole solo una prestazione; cerca un **Professionista della Salute** che prenda in carico il suo caso.
 
-### Fase 1: Assessment & Business Case
+**Il Momento "So What?":** Al termine di una visita, il paziente riceve un referto (spesso incomprensibile) e si pone la domanda: *"E adesso?"*
 
-**4-6 settimane** per una valutazione completa che include:
+Senza una guida, subentrano ansia, incomprensione e barriere logistiche. Il risultato?
 
-| Dimensione | Cosa valutiamo |
-|------------|----------------|
-| **Costi diretti** | Canoni, fee variabili, costi di integrazione |
-| **Costi indiretti** | Tempo interno, workaround, inefficienze |
-| **Lock-in** | Dati, integrazioni, dipendenze organizzative |
-| **Vincoli operativi** | SLA, compliance, requisiti specifici |
+> **Il 70% dei pazienti non ritorna** nella stessa struttura per i follow-up prescritti se lasciato a se stesso. Un danno clinico ed economico enorme.
 
-L'output è una stima realistica del costo di sviluppo dell'alternativa custom, basata su analisi funzionale dettagliata, benchmark su progetti comparabili e fattore AI.
+### La barriera invisibile: i dati non strutturati
 
-**Deliverable:** Business case completo con ROI, break-even e analisi dei rischi.
+Perché le strutture non richiamano i pazienti? Perché **non sanno chi richiamare e perché**.
 
-> L'assessment è il momento della verità. Se non conviene costruire, lo diciamo chiaramente. Non abbiamo interesse a vendere progetti che non hanno senso economico.
+| Il problema | La dimensione |
+|-------------|---------------|
+| Dati sanitari non strutturati | **80%** del totale |
+| Formato dei dati | Testo libero, PDF, note |
+| Visibilità nei sistemi gestionali | Praticamente zero |
 
----
+Un ospedale non può automatizzare ciò che non può leggere. Fino ad oggi, l'unica soluzione era la lettura manuale: lenta, costosa, fallibile.
 
-### Fase 2: Build — Sviluppo AI-Driven
-
-**Solo se il business case è positivo.**
-
-Progettiamo e costruiamo la soluzione custom con un approccio che combina sviluppo AI-first, architettura cloud-native e migrazione gestita con piano di rollback.
-
-<!--ILLUSTRATION:build-process-->
-
-**AI-First Development:** generazione codice assistita, testing automatizzato, documentazione sempre in sync.
-
-**Architettura Moderna:** cloud-native, API-first, ownership completa del cliente sul codice.
-
-**Migrazione Gestita:** transizione graduale, parallel-run per validazione, rollback plan sempre disponibile.
-
-Dopo il go-live, due opzioni: **handoff completo** al team interno (con training e knowledge transfer) o **manutenzione gestita** da Buildo (con SLA definiti). La scelta dipende dalle capability interne e dalla strategicità della soluzione.
+<!--ILLUSTRATION:data-problem-->
 
 <!--PAGEBREAK-->
 
-## Perché Buildo
+## II. La soluzione ReportAId
 
-### 15 anni di custom software per enterprise
+### Dall'AI generativa all'AI estrattiva
 
-Non siamo una software house generalista. Siamo specializzati in progetti custom complessi per grandi organizzazioni. Conosciamo le dinamiche enterprise: compliance, procurement, stakeholder multipli, integration hell.
+Mentre il mercato parla di AI per *generare* contenuti, ReportAId usa i Large Language Models per fare l'opposto: **estrarre valore e intento** da documenti esistenti.
 
-### AI come moltiplicatore, non come sostituto
+Il sistema "legge" il referto come farebbe un medico esperto, identificando:
 
-Usiamo l'AI per amplificare l'efficienza dei nostri team senior, non per sostituire competenza con automazione. Il risultato: tempi ridotti senza compromessi sulla qualità.
+- Diagnosi e anamnesi
+- Prescrizioni terapeutiche e strumentali
+- Tempistiche di follow-up (es. "controllo tra 12 mesi")
 
-### Founders che parlano la lingua del SaaS
+<!--ILLUSTRATION:ai-extraction-->
 
-Buildo non è una software house tradizionale. È una Software Factory fondata da imprenditori che hanno creato e scalato prodotti SaaS in prima persona: ReportAId, LexDo.It, Banksealer e molte altre.
+### Il "Super Case Manager" digitale
 
-Conosciamo i business model SaaS dall'interno — pricing, unit economics, churn, marginalità. Questo ci permette di guidare un'analisi che non è solo tecnica, ma profondamente orientata al business.
+**Patient Relationship Management (PRM):** Non è un semplice CRM commerciale, è un gestore di percorsi clinici.
 
-<!--PAGEBREAK-->
+Appena il referto è firmato, ReportAId attiva un workflow automatico:
 
-## Il modello economico
+**Canale Diretto:** Invia al paziente (via WhatsApp/Email) non solo il referto, ma un link per prenotare *esattamente* ciò che il medico ha prescritto, nel momento giusto.
 
-<!--ILLUSTRATION:cost-chart-->
+**Abbattimento delle Barriere:** Elimina la necessità di decifrare la calligrafia, chiamare il call center o cercare disponibilità.
 
-### Caso studio: CRM ospedaliero per comunicazioni pazienti
-
-Un gruppo ospedaliero con 10 milioni di comunicazioni annue (SMS + WhatsApp) verso i pazienti.
-
-**Situazione attuale (SaaS)**
-
-| Voce | Costo annuo |
-|------|-------------|
-| Canone piattaforma | €200.000 |
-| Messaggistica (10M × €0.08) | €800.000 |
-| **Totale** | **€1.000.000** |
-
-**Soluzione custom**
-
-| Voce | Costo |
-|------|-------|
-| Sviluppo una tantum | €800.000 |
-| Manutenzione annua | €100.000 |
-| Messaggistica a costo (10M × €0.05) | €500.000 |
-| **Totale annuo (post go-live)** | **€600.000** |
-
-**ROI**
-
-| Metrica | Valore |
-|---------|--------|
-| Risparmio annuo | €400.000 |
-| **Break-even** | **24 mesi** |
-| **Risparmio a 5 anni** | **€1.200.000** |
-
-> Il risparmio deriva da due leve: eliminazione del canone piattaforma e messaggistica acquistata a prezzo di mercato invece che con markup del 60%.
-
-### Quando ha senso
-
-- ✅ Costo SaaS > €300K/anno
-- ✅ Pricing legato al volume (cresce con il business)
-- ✅ Funzionalità utilizzate < 40% del totale
-- ✅ Integrazioni custom già significative
-- ✅ Roadmap SaaS disallineata dai bisogni
-
-### Quando NON ha senso
-
-- ❌ SaaS con pricing flat e sostenibile
-- ❌ Funzionalità in rapida evoluzione (es. AI-native products)
-- ❌ Team interno non in grado di gestire manutenzione
-- ❌ Vendor lock-in troppo profondo (dati, processi, competenze)
+**Privacy & Trust:** Un'architettura ibrida (Edge/Cloud) garantisce che i dati sensibili restino al sicuro.
 
 <!--PAGEBREAK-->
 
-## Come iniziare
+## III. L'impatto sul business
 
-### 1. Discovery Call
-Una conversazione di 45 minuti per capire il contesto: quali SaaS pesano di più, quali pain point operativi, quale appetito per il cambiamento.
+### New Business vs. Recurring Business
 
-### 2. Quick Scan
-Se c'è potenziale, facciamo un'analisi preliminare (1-2 settimane) per validare l'opportunità prima di un assessment completo.
+Le strutture spendono fortune in marketing per acquisire nuovi pazienti, ignorando la miniera d'oro dei pazienti già in casa.
 
-### 3. Assessment
-Se il Quick Scan è positivo, partiamo con l'analisi approfondita e il business case.
+<!--ILLUSTRATION:business-impact-->
+
+| Metrica | Risultato |
+|---------|-----------|
+| Pazienti ricorrenti | **+21%** |
+| Open rate comunicazioni | **70%** |
+| Pazienti persi recuperabili | Significativa quota del 70% |
+
+> Il paziente *vuole* essere guidato. L'open rate del 70% lo dimostra.
+
+### Business Intelligence predittiva
+
+L'aggregazione dei dati strutturati permette di vedere il futuro.
+
+**Esempio:** Se l'analisi dei referti mostra un picco di prescrizioni per "RM 3 Tesla", la direzione può pianificare investimenti basandosi su **domanda certa**, non su stime.
+
+Trasformiamo le prescrizioni in piani industriali.
+
+### La fidelizzazione tramite l'esperienza di cura
+
+Quando il medico scrive "ci vediamo tra un anno" e il sistema ti contatta proattivamente 11 mesi dopo, la fiducia si sposta dal singolo professionista al **Brand della Struttura**.
+
+Il paziente percepisce di essere al centro di un team che comunica. Questo riduce lo smarrimento e aumenta la compliance terapeutica.
+
+<!--PAGEBREAK-->
+
+## IV. Conclusione
+
+### Il futuro è Data-Driven Care
+
+Non basta più erogare la prestazione. Bisogna **gestire la relazione**.
+
+Le strutture che vinceranno nel prossimo decennio saranno quelle capaci di usare l'AI non per sostituire il medico, ma per **potenziare la connessione** tra medico e paziente, trasformando ogni referto in un impegno di cura a lungo termine.
 
 ---
 
-## Contatti
+## Attiva ReportAId
 
-**Buildo**
-Via Malaga 4, Milano
+Smettete di lasciare che l'80% dei vostri dati e il 70% dei vostri futuri appuntamenti rimangano intrappolati in un PDF.
 
-[buildo.com](https://www.buildo.com)
-[hello@buildo.com](mailto:hello@buildo.com)
+**ReportAId**
+[reportaid.ai](https://www.reportaid.ai)
+[hello@reportaid.ai](mailto:hello@reportaid.ai)
 
 ---
 
-*Questo documento è stato prodotto da Buildo nel 2026. Le stime e gli esempi sono indicativi e vanno validati caso per caso.*
+*© 2026 ReportAId. Tutti i dati citati derivano da analisi interne e case study con strutture partner.*

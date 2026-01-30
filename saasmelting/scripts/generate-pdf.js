@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 
 const PORT = process.env.PORT || 5173;
 const URL = `http://localhost:${PORT}/`;
-const OUTPUT = process.env.OUTPUT || 'SaaS_Melting_Whitepaper.pdf';
+const OUTPUT = process.env.OUTPUT || 'ReportAId_PLTV_Whitepaper.pdf';
 
 async function generatePDF() {
   console.log(`Connecting to ${URL}...`);
