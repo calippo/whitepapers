@@ -6,9 +6,15 @@
 
 ## Executive Summary
 
-Le strutture sanitarie moderne eccellono nell'acquisizione di nuovi pazienti ("New Business") ma falliscono sistematicamente nella fidelizzazione ("Recurring Business") a causa di un **Operational Void**: l'incapacità di trasformare i dati clinici non strutturati in azioni successive concrete.
+**70% dei pazienti non torna.** Su 10 pazienti che visitano la vostra struttura oggi, 7 non torneranno per il follow-up prescritto. Non per insoddisfazione — perché nessuno li ha richiamati.
 
-ReportAId colma questo vuoto utilizzando l'AI per convertire l'intento clinico in percorsi di cura automatizzati, trasformando la medicina episodica in un Patient Journey continuo.
+**Perché?** L'80% dei dati clinici è intrappolato in PDF e testo libero. I vostri sistemi gestionali non sanno chi richiamare, quando, e per cosa.
+
+**Il costo dell'inazione:** Ogni paziente perso vale 5-10x il costo di acquisizione. State investendo in marketing per riempire un secchio bucato.
+
+**La soluzione:** ReportAId trasforma automaticamente ogni referto firmato in un'azione concreta — un messaggio al paziente, una prenotazione pre-compilata, un promemoria al momento giusto.
+
+**I risultati:** +21% pazienti ricorrenti. 70% open rate sulle comunicazioni. ROI misurabile dal primo mese.
 
 <!--ILLUSTRATION:patient-gap-->
 
